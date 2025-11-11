@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Belleza & Estilo</title>
+  <!-- 🔗 Enlace al archivo CSS -->
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+
+<body>
+  <!-- ========================================= -->
+  <!-- 🔹 ENCABEZADO / MENÚ DE NAVEGACIÓN -->
+  <!-- ========================================= -->
+  <header>
+    <div class="logo">💇‍♀️ Belleza & Estilo</div>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========================================= -->
+  <!-- 🔹 SECCIÓN PRINCIPAL / HERO -->
+  <!-- ========================================= -->
+  <section id="inicio" class="hero">
+    <div class="hero-text">
+      <h1>Transforma tu estilo con nosotros</h1>
+      <p>Tu belleza, nuestro arte ✨</p>
+      <hr><br>
+      <a href="#contacto" class="btn">Reserva tu cita</a>
+    </div>
+  </section>
+
+  <!-- ========================================= -->
+  <!-- 🔹 SECCIÓN DE SERVICIOS -->
+  <!-- ========================================= -->
+  <section id="servicios" class="servicios">
+    <h2>Servicios</h2>
+    <div class="servicios-grid">
+
+      <!-- 🟣 Servicio 1 -->
+      <div class="servicio">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.NOyE7TGBkMqc1OM6yQQkIAHaE7?pid=Api&P=0&h=180" alt="Corte de cabello" />
+        <h3>Corte y Peinado</h3>
+        <p>Estilos modernos y personalizados para ti.</p>
+      </div>
+
+      <!-- 🟣 Servicio 2 -->
+      <div class="servicio">
+        <img src="https://i.pinimg.com/originals/74/4e/c7/744ec79621e20ff08d6f0a104c0d6a70.jpg" alt="Coloración" />
+        <h3>Coloración</h3>
+        <p>Transforma tu look con los mejores productos.</p>
+      </div>
+
+      <!-- 🟣 Servicio 3 -->
+      <div class="servicio">
+        <img src="https://askanydifference.com/wp-content/uploads/2022/08/Difference-Between-Manicure-and-Pedicure.jpg" alt="Manicure" />
+        <h3>Manicure & Pedicure</h3>
+        <p>Relaja tus manos y pies con nuestro cuidado profesional.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================= -->
+  <!-- 🔹 SECCIÓN SOBRE NOSOTROS -->
+  <!-- ========================================= -->
+  <section id="nosotros" class="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>
+      En <strong>Belleza & Estilo</strong> nos apasiona realzar tu belleza natural.  
+      Contamos con más de 10 años de experiencia y un equipo dedicado a brindarte la mejor atención
+      en un ambiente relajado y elegante.
+    </p>
+  </section>
+
+  <!-- ========================================= -->
+  <!-- 🔹 SECCIÓN DE CONTACTO -->
+  <!-- ========================================= -->
+  <section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <form id="contactForm">
+      <!-- 🟢 Campo: Nombre -->
+      <input type="text" id="nombre" placeholder="Tu nombre" required />
+
+      <!-- 🟢 Campo: Correo -->
+      <input type="email" id="email" placeholder="Tu correo" required />
+
+      <!-- 🟢 Campo: Mensaje -->
+      <textarea id="mensaje" placeholder="Tu mensaje" required></textarea>
+
+      <!-- 🟢 Botón de envío -->
+      <button type="submit">Enviar</button>
+    </form>
+
+    <!-- 🟢 Mensaje de éxito o error -->
+    <p class="mensaje-exito" id="mensajeExito"></p>
+  </section>
+
+  <!-- ========================================= -->
+  <!-- 🔹 PIE DE PÁGINA -->
+  <!-- ========================================= -->
+  <footer>
+    <p>© 2025 <strong>BAPG.corp</strong> | Todos los derechos reservados</p>
+  </footer>
+
+  <!-- ========================================= -->
+  <!-- 🔹 ENLACE AL SCRIPT JS -->
+  <!-- ========================================= -->
+  <script src="script.js"></script>
+</body>
+</html>
